@@ -1,5 +1,5 @@
 # Maintainer: JohnCh <johnchiao@outlook.com>
-pkgname=aurora
+pkgname=aurora-cli
 pkgver=0.1.0
 pkgrel=1
 pkgdesc="Lightweight CLI for maintaining AUR packages"
@@ -11,7 +11,7 @@ makedepends=()
 optdepends=(
   'base-devel'
   'paru'
-  'yay''
+  'yay'
   'sudo'
 )
 # aurutils 也提供 /usr/bin/aur，两者装一起会文件冲突
